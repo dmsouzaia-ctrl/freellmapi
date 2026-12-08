@@ -18,6 +18,7 @@ This is the user entry point — start here to install the gateway, call the Ope
 
 - [Android with Termux](install/02-android-termux.md) — experimental local installation using Node's built-in SQLite driver.
 - [Kaggle Notebooks](install/03-kaggle.md) — experimental: run the router inside a Kaggle notebook session, with keys from Kaggle Secrets.
+- [Kaggle GPU as a custom provider](providers/05-kaggle-gpu.md) — experimental: serve open-weight models from Kaggle's free GPU and add them as a custom provider.
 - [Fallback chains](fallback/01-named-chains.md) — named fallback-chain lifecycle, empty-chain authoritative 400, `auto:<name>` routing, and catalog-sync backfill.
 - [Docker deployment](../../docker/README.md) — container configuration and persistent storage.
 - [Desktop app](../../desktop/README.md) — build and package the Electron application.
