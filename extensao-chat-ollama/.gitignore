@@ -1,0 +1,3 @@
+host/config.json
+host/ollama-serve.log
+host/*.launcher.json

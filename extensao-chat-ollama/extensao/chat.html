@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Chat MedGemma (Ollama)</title>
+  <link rel="stylesheet" href="chat.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="20" height="20">
+    <select id="model" title="Modelo"></select>
+    <span id="status" class="status"><span class="dot"></span><span id="status-text">Conectando…</span></span>
+    <button id="menu-btn" class="icon-btn" title="Opções" aria-label="Opções">⋯</button>
+    <div id="menu" class="menu" hidden>
+      <label><input type="checkbox" id="show-thinking"> Mostrar raciocínio do modelo</label>
+      <button id="restart">Ligar servidor de novo</button>
+      <button id="clear">Limpar conversa</button>
+    </div>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main id="messages" aria-live="polite">
+    <div class="empty" id="empty">
+      <img src="icons/icon128.png" alt="" width="64" height="64">
+      <p>Faça uma pergunta ao modelo.</p>
+      <p class="hint">Enter envia · Shift+Enter quebra linha</p>
+    </div>
+  </main>
+
+  <footer>
+    <textarea id="input" rows="2" placeholder="Digite sua pergunta…"></textarea>
+    <button id="send" class="primary" title="Enviar">Enviar</button>
+    <button id="stop" class="danger" title="Parar" hidden>Parar</button>
+  </footer>
+  <p class="disclaimer">Respostas geradas por IA. Não substituem avaliação médica.</p>
+
+  <script src="chat.js"></script>
+</body>
+</html>
