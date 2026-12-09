@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Chat MedGemma (Ollama)",
+  "version": "1.0.0",
+  "description": "Janela de chat redimensionável para conversar com modelos do Ollama local. Liga o servidor do Ollama ao abrir.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0azlJ76djYcXfjSRCKpezsY8de7kT/CkkSVd/WfkqxrnD7lgfhZGgWZz8K9XWcd3cBS67Ag8zMjbD8R4xZ73g02Mgsu+VjqQkg+D2AyIFAGStdkY1URGPJ4dkpHo+sGgqZYhvmzLfBq8IPPAR/SfosqlQsH7BIVygiIdauxZpFSncotRhz+nHsOM2/6OC0tgIBwTIvi+zXVFY412EPBfBFx3Xim0I16ojZzHZw8TOln/dhAmq2tMLVlv+7rfm0P4As820uWJ8dgXRv4GdflfkIYXXfTUvyC02vKxtcr0EST2xokCSDqGgNTvT4YxlYELvfecbi1D7uslAJ9DvZcDcQIDAQAB",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Abrir chat do Ollama",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["nativeMessaging", "storage", "declarativeNetRequest"],
+  "host_permissions": ["http://localhost:11434/*", "http://127.0.0.1:11434/*"]
+}
