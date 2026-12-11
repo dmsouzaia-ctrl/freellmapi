@@ -1,10 +1,10 @@
-**English**
+**English** · [Português (Brasil)](../../pt-br/install/03-kaggle.md)
 
 # Kaggle Notebooks
 
 > Experimental and community-supported. FreeLLMAPI runs inside a Kaggle notebook session and stops when the session ends.
 
-Use this when you want a FreeLLMAPI `/v1` endpoint inside a Kaggle notebook, for example to run evaluations or batch jobs against free-tier models from the same kernel. The ready-made notebook is [`examples/kaggle/freellmapi-kaggle.ipynb`](../../../examples/kaggle/freellmapi-kaggle.ipynb).
+Use this when you want a FreeLLMAPI `/v1` endpoint inside a Kaggle notebook, for example to run evaluations or batch jobs against free-tier models from the same kernel. The ready-made notebook is [`examples/kaggle/freellmapi-kaggle.ipynb`](../../../examples/kaggle/freellmapi-kaggle.ipynb) (Portuguese: [`freellmapi-kaggle-pt-br.ipynb`](../../../examples/kaggle/freellmapi-kaggle-pt-br.ipynb)).
 
 To go the other way and use Kaggle's free GPU as a model provider for a FreeLLMAPI you already run, see [Kaggle GPU as a custom provider](../providers/05-kaggle-gpu.md).
 

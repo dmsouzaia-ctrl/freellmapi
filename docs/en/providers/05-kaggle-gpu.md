@@ -1,10 +1,10 @@
-**English**
+**English** · [Português (Brasil)](../../pt-br/providers/05-kaggle-gpu.md)
 
 # Kaggle GPU as a custom provider
 
 > Experimental and community-supported. The endpoint exists only while a Kaggle notebook session runs.
 
-Kaggle notebooks come with a free GPU allowance. [`examples/kaggle/freellmapi-kaggle-gpu-provider.ipynb`](../../../examples/kaggle/freellmapi-kaggle-gpu-provider.ipynb) runs open-weight models on that GPU with [Ollama](https://ollama.com) and publishes an OpenAI-compatible `/v1` URL. You add that URL to FreeLLMAPI as a custom provider. FreeLLMAPI itself keeps running wherever it already runs.
+Kaggle notebooks come with a free GPU allowance. [`examples/kaggle/freellmapi-kaggle-gpu-provider.ipynb`](../../../examples/kaggle/freellmapi-kaggle-gpu-provider.ipynb) (Portuguese: [`freellmapi-kaggle-gpu-provider-pt-br.ipynb`](../../../examples/kaggle/freellmapi-kaggle-gpu-provider-pt-br.ipynb)) runs open-weight models on that GPU with [Ollama](https://ollama.com) and publishes an OpenAI-compatible `/v1` URL. You add that URL to FreeLLMAPI as a custom provider. FreeLLMAPI itself keeps running wherever it already runs.
 
 ```
 FreeLLMAPI ──HTTPS + Bearer token──> Cloudflare quick tunnel ──> auth_proxy.py ──> Ollama (GPU)
